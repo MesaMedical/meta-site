@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mesa Medical | Weight Loss & Peptides</title>
+  <meta name="description" content="Clinically guided weight loss and peptide wellness programs from Mesa Medical." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Authorize.net Accept.js Sandbox. Change to production URL before launch. -->
+  <!-- Sandbox: https://jstest.authorize.net/v1/Accept.js -->
+  <!-- Production: https://js.authorize.net/v1/Accept.js -->
+  <script type="text/javascript" src="https://jstest.authorize.net/v1/Accept.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .product-card:hover { transform: translateY(-4px); }
+  </style>
+</head>
+<body class="bg-[#f4f4f2] text-slate-900 pb-24">
+
+  <div class="bg-[#ef8d22] text-white text-center py-2 text-sm font-bold">
+    Limited Time: Free Shipping + Bundle Savings Applied
+  </div>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="h-12 w-12 rounded-full border-4 border-[#ef8d22] border-r-transparent border-b-transparent"></div>
+        <div>
+          <div class="text-xl font-black tracking-tight text-slate-900">MESA MEDICAL</div>
+          <div class="text-xs font-bold text-[#ef8d22]">Health & Wellness</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-8 text-sm font-semibold text-slate-700">
+        <a href="#treatments" class="hover:text-[#ef8d22]">Treatments</a>
+        <a href="#catalog" class="hover:text-[#ef8d22]">Catalog</a>
+        <a href="#checkout" class="hover:text-[#ef8d22]">Checkout</a>
+        <a href="#services" class="hover:text-[#ef8d22]">Services</a>
+        <a href="#contact" class="hover:text-[#ef8d22]">Contact</a>
+      </nav>
+      <a href="#checkout" class="bg-[#ef8d22] text-white px-5 py-3 rounded-2xl font-black shadow-lg">Start My Program</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-[1.05fr_0.95fr] gap-12">
+        <div>
+          <div class="inline-flex rounded-full border border-[#e7b84d]/40 bg-[#fff7ef] px-4 py-2 text-sm font-semibold mb-4">
+            Medically Guided Weight Loss & Wellness
+          </div>
+          <h1 class="text-5xl md:text-7xl font-black leading-[0.95] tracking-tight">
+            Sustainable weight loss and optimized health <span class="text-[#ef8d22]">without the guesswork</span>
+          </h1>
+          <p class="mt-6 max-w-2xl text-xl text-slate-600">
+            Clinically guided peptide therapies with provider support, transparent pricing, fast shipping, and a cleaner path from consult to results.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#checkout" class="rounded-2xl bg-[#ef8d22] px-6 py-4 font-black text-white shadow-lg">Start My Program</a>
+            <a href="#catalog" class="rounded-2xl border border-slate-300 bg-white px-6 py-4 font-bold">Explore Peptides</a>
+          </div>
+          <div class="mt-10 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-3xl border bg-white p-5 font-black shadow-sm">Clinically guided plans</div>
+            <div class="rounded-3xl border bg-white p-5 font-black shadow-sm">Fast discreet shipping</div>
+            <div class="rounded-3xl border bg-white p-5 font-black shadow-sm">No membership fees</div>
+            <div class="rounded-3xl border bg-white p-5 font-black shadow-sm">Ongoing support</div>
+          </div>
+        </div>
+
+        <div class="rounded-[36px] border border-slate-200 bg-white p-8 shadow-2xl">
+          <div class="text-sm font-semibold uppercase tracking-[0.22em] text-[#d9861f]">Most Popular Treatment</div>
+          <h2 class="mt-2 text-4xl font-black">Semaglutide</h2>
+          <p class="mt-2 text-slate-600">Appetite control, reduced cravings, and provider-guided weight loss support.</p>
+
+          <div class="mt-6 grid grid-cols-4 gap-3" id="dose-buttons"></div>
+          <div class="mt-3 text-xs text-slate-500">2.5mg is compounded by our pharmacy. All other Semaglutide doses are reconstituted in-clinic.</div>
+
+          <div class="mt-8 grid gap-6 md:grid-cols-[0.9fr_1.1fr] md:items-center">
+            <div class="flex h-[320px] items-center justify-center justify-self-center rounded-[28px] bg-white p-4">
+              <div id="hero-vial" class="h-full w-full flex items-center justify-center"></div>
+            </div>
+            <div>
+              <div class="text-sm font-semibold uppercase tracking-[0.2em] text-[#d9861f]">Selected Program</div>
+              <div class="mt-2 text-3xl font-black"><span id="hero-price">$125</span><span class="text-base font-semibold text-slate-500"> / month</span></div>
+              <ul class="mt-4 space-y-2 text-slate-700">
+                <li>• Appetite control support</li>
+                <li>• Provider-guided dosing</li>
+                <li>• Fast, discreet shipping</li>
+              </ul>
+              <a href="#checkout" class="mt-6 block w-full text-center rounded-2xl bg-[#ef8d22] px-6 py-4 font-black text-white shadow-lg">Get Started</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="treatments" class="max-w-7xl mx-auto px-6 py-16">
+      <div class="text-sm font-semibold uppercase tracking-[0.22em] text-[#d9861f]">Featured Treatments</div>
+      <h2 class="mt-3 text-4xl md:text-5xl font-black">Choose the program that fits your goals</h2>
+      <div id="featured-products" class="mt-10 grid gap-6 lg:grid-cols-3"></div>
+    </section>
+
+    <section id="catalog" class="bg-white py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-sm font-semibold uppercase tracking-[0.22em] text-[#d9861f]">Product Catalog</div>
+        <h2 class="mt-3 text-4xl md:text-5xl font-black">Full product catalog</h2>
+        <div id="catalog-products" class="mt-10 grid gap-6 lg:grid-cols-2"></div>
+      </div>
+    </section>
+
+    <section id="checkout" class="bg-[#0f1928] py-16 text-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center">
+          <div class="text-sm uppercase tracking-[0.2em] text-[#e7b84d]">Checkout Experience</div>
+          <h2 class="mt-3 text-4xl font-black">Secure checkout</h2>
+        </div>
+
+        <div class="mt-10 grid gap-8 lg:grid-cols-2">
+          <div class="rounded-2xl bg-white p-8 text-slate-900">
+            <div class="mb-5 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">
+              <div class="font-black">Only 7 new patient spots left this week</div>
+              <div>Provider capacity is limited to maintain quality support.</div>
+            </div>
+
+            <div class="mb-5 rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div class="text-sm">★★★★★ “The support was real, the process was easy, and shipping was fast.”</div>
+              <div class="mt-2 text-xs font-bold text-slate-500">— Mesa Medical Patient</div>
+            </div>
+
+            <div class="text-sm font-semibold uppercase text-[#d9861f]">Order Summary</div>
+            <div class="mt-4 flex items-center gap-4">
+              <div id="checkout-vial" class="h-24 w-20 rounded-xl bg-white flex items-center justify-center"></div>
+              <div>
+                <div class="text-2xl font-black">Semaglutide <span id="checkout-dose">5 MG</span></div>
+                <div class="mt-1 text-slate-600">Monthly Program</div>
+              </div>
+            </div>
+
+            <div class="mt-6 space-y-2 text-sm">
+              <div class="flex justify-between"><span>Base Program</span><span id="base-price">$125</span></div>
+              <label class="flex items-center justify-between cursor-pointer">
+                <span>NAD+ Add-on</span>
+                <span class="flex items-center gap-2"><span>$110</span><input id="nad-addon" type="checkbox" checked /></span>
+              </label>
+              <label class="flex items-center justify-between cursor-pointer font-semibold text-[#d9861f]">
+                <span>Recovery Stack</span>
+                <span class="flex items-center gap-2"><span>$249</span><input id="recovery-stack" type="checkbox" checked /></span>
+              </label>
+              <div id="bundle-savings" class="flex justify-between text-green-600"><span>Bundle Savings</span><span>-$41</span></div>
+              <div class="flex justify-between"><span>Shipping</span><span>Free</span></div>
+            </div>
+
+            <div class="mt-6 flex justify-between border-t pt-4 text-lg font-black"><span>Total</span><span id="order-total">$484/mo</span></div>
+
+            <form id="payment-form" class="mt-6 space-y-3">
+              <input id="customer-name" class="w-full border rounded-xl px-4 py-3" placeholder="Full name" required />
+              <input id="customer-email" type="email" class="w-full border rounded-xl px-4 py-3" placeholder="Email" required />
+              <input id="card-number" class="w-full border rounded-xl px-4 py-3" placeholder="Card number" autocomplete="cc-number" />
+              <div class="grid grid-cols-3 gap-3">
+                <input id="exp-month" class="border rounded-xl px-4 py-3" placeholder="MM" autocomplete="cc-exp-month" />
+                <input id="exp-year" class="border rounded-xl px-4 py-3" placeholder="YYYY" autocomplete="cc-exp-year" />
+                <input id="card-code" class="border rounded-xl px-4 py-3" placeholder="CVV" autocomplete="cc-csc" />
+              </div>
+              <button type="submit" class="w-full rounded-2xl bg-[#ef8d22] py-4 font-black text-white">Complete Order</button>
+              <div class="text-xs text-slate-500 text-center">
+                Production note: Authorize.net Accept.js needs your Public Client Key + API Login ID and a backend endpoint.
+              </div>
+            </form>
+          </div>
+
+          <div class="rounded-2xl bg-white/5 p-8">
+            <div class="text-xl font-black">Add-ons to increase results</div>
+            <div class="mt-4 rounded-xl border border-[#ef8d22] bg-[#ef8d22]/20 p-4">
+              <div class="text-sm font-black text-[#ef8d22]">🔥 RECOMMENDED BUNDLE</div>
+              <div class="mt-1 font-semibold">Recovery Stack (BPC-157 + TB-500 + Sermorelin)</div>
+              <div class="text-sm text-slate-300">$249 bundled price — Save $41</div>
+            </div>
+            <div id="add-on-list" class="mt-4 space-y-3"></div>
+            <div class="mt-6 rounded-2xl border border-white/10 bg-white/5 p-5">
+              <div class="text-sm font-black text-[#e7b84d]">Recent Patient Activity</div>
+              <div class="mt-3 space-y-2 text-sm text-slate-300">
+                <div>• 3 patients started Semaglutide today</div>
+                <div>• 2 patients added the Recovery Stack this week</div>
+                <div>• Most selected: 10 MG Recommended Dose</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="border-y border-slate-200 bg-white py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl md:text-5xl font-black">More than peptides</h2>
+        <div class="mt-8 grid gap-4 md:grid-cols-5">
+          <div class="rounded-[26px] border bg-slate-50 p-5 font-black shadow-sm">Medical Weight Loss</div>
+          <div class="rounded-[26px] border bg-slate-50 p-5 font-black shadow-sm">Red Light Therapy</div>
+          <div class="rounded-[26px] border bg-slate-50 p-5 font-black shadow-sm">IV Therapy</div>
+          <div class="rounded-[26px] border bg-slate-50 p-5 font-black shadow-sm">Neuropathy Care</div>
+          <div class="rounded-[26px] border bg-slate-50 p-5 font-black shadow-sm">3D Body Scanner</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="fixed bottom-0 left-0 right-0 z-50 flex items-center justify-between border-t bg-white p-4 shadow-2xl">
+    <div><div class="text-xs font-bold text-slate-500">Selected total</div><div id="sticky-total" class="font-black">$484/mo</div></div>
+    <div class="hidden text-sm font-bold text-red-600 md:block">Only 7 patient spots left this week</div>
+    <a href="#checkout" class="rounded-xl bg-[#ef8d22] px-6 py-3 font-black text-white">Start Now</a>
+  </div>
+
+  <footer id="contact" class="bg-[#111827] text-white">
+    <div class="max-w-7xl mx-auto grid gap-10 px-6 py-14 md:grid-cols-4">
+      <div class="flex items-center gap-3">
+        <div class="h-12 w-12 rounded-full border-4 border-[#ef8d22] border-r-transparent border-b-transparent"></div>
+        <div>
+          <div class="text-xl font-black tracking-tight text-slate-900">MESA MEDICAL</div>
+          <div class="text-xs font-bold text-[#ef8d22]">Health & Wellness</div>
+        </div>
+      </div>
+      <div><div class="text-sm uppercase tracking-[0.2em] text-slate-400">Phone</div><div class="mt-3 text-lg font-bold">435-275-2949</div></div>
+      <div><div class="text-sm uppercase tracking-[0.2em] text-slate-400">Email</div><div class="mt-3 text-lg font-bold">sales@mesamedclinic.com</div></div>
+      <div><div class="text-sm uppercase tracking-[0.2em] text-slate-400">Location</div><div class="mt-3 text-lg font-bold">1086 S Main St, Suite 102B<br />St. George, UT 84770</div></div>
+    </div>
+  </footer>
+
+  <script>
+    function vialGraphic(product, dose) {
+      return `
+        <div class="relative mx-auto h-full min-h-[120px] w-[120px] flex items-center justify-center">
+          <div class="relative h-[92%] w-[80px]">
+            <div class="absolute left-1/2 top-0 h-8 w-20 -translate-x-1/2 rounded-t-2xl bg-[#ef8d22] shadow"></div>
+            <div class="absolute left-1/2 top-7 h-7 w-16 -translate-x-1/2 rounded-b-xl bg-black"></div>
+            <div class="absolute left-1/2 top-12 h-[78%] w-24 -translate-x-1/2 rounded-[22px] border-2 border-slate-300 bg-white shadow-lg"></div>
+            <div class="absolute left-1/2 top-[31%] h-[48%] w-[88px] -translate-x-1/2 overflow-hidden rounded-lg border border-slate-200 bg-white">
+              <div class="px-2 pt-2 text-center">
+                <div class="text-[8px] font-black tracking-tight text-black">MESA MEDICAL</div>
+                <div class="mt-2 text-[13px] font-black leading-none text-[#ef8d22]">${product}</div>
+                <div class="mx-auto mt-2 w-fit rounded border border-[#ef8d22] px-2 py-0.5 text-[11px] font-black text-black">${dose}</div>
+                <div class="mt-2 text-[7px] font-bold text-slate-500">PURITY 99%</div>
+              </div>
+              <div class="absolute bottom-0 left-0 h-6 w-12 bg-black" style="clip-path: polygon(0 100%,0 35%,20% 60%,35% 15%,52% 100%,70% 30%,100% 100%)"></div>
+              <div class="absolute bottom-0 right-0 h-8 w-12 rounded-tl-2xl bg-[#ef8d22]"></div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    const semaglutide = {
+      '2.5 MG': { price: 189, product: 'SEMAGLUTIDE', dose: '2.5 MG', type: 'Compounded' },
+      '5 MG': { price: 125, product: 'SEMAGLUTIDE', dose: '5 MG', type: 'Clinic' },
+      '10 MG': { price: 150, product: 'SEMAGLUTIDE', dose: '10 MG', type: 'Clinic' },
+      '20 MG': { price: 175, product: 'SEMAGLUTIDE', dose: '20 MG', type: 'Clinic' }
+    };
+    const products = [
+      { name: 'Semaglutide', accent: 'Weight Loss', price: 'From $125', doses: ['2.5 MG','5 MG','10 MG','20 MG'], productLabel: 'SEMAGLUTIDE', imageDose: '5 MG', desc: 'Appetite regulation and reduced cravings.', benefits: ['Reduced hunger','Portion control','Provider-guided plan'] },
+      { name: 'Tirzepatide', accent: 'Weight Loss', price: 'From $150', doses: ['10 MG','20 MG','30 MG'], productLabel: 'TIRZEPATIDE', imageDose: '10 MG', desc: 'Dual-action appetite and metabolic support.', benefits: ['Stronger appetite support','Metabolic support','Progressive dosing'] },
+      { name: 'Retatrutide', accent: 'Advanced', price: 'From $185', doses: ['5 MG','10 MG','20 MG'], productLabel: 'RETATRUTIDE', imageDose: '5 MG', desc: 'Advanced support for premium weight loss goals.', benefits: ['Advanced control','Premium support','High-performance option'] },
+      { name: 'BPC-157', accent: 'Recovery', price: 'From $95', doses: ['5 MG','10 MG'], productLabel: 'BPC-157', imageDose: '5 MG', desc: 'Recovery, healing, tissue repair, and gut support.', benefits: ['Recovery','Tissue repair','Gut support'] },
+      { name: 'TB-500', accent: 'Recovery', price: 'From $95', doses: ['5 MG','10 MG'], productLabel: 'TB-500', imageDose: '5 MG', desc: 'Mobility, recovery, and performance consistency.', benefits: ['Mobility','Recovery','Performance'] },
+      { name: 'Sermorelin', accent: 'Wellness', price: 'From $100', doses: ['5 MG'], productLabel: 'SERMORELIN', imageDose: '5 MG', desc: 'Sleep, recovery, and natural hormone optimization.', benefits: ['Sleep','Recovery','Hormone support'] },
+      { name: 'Ipamorelin', accent: 'Wellness', price: 'From $125', doses: ['5 MG','10 MG'], productLabel: 'IPAMORELIN', imageDose: '5 MG', desc: 'Growth hormone support, recovery, and body composition.', benefits: ['GH support','Recovery','Sleep quality'] },
+      { name: 'NAD+', accent: 'Wellness', price: 'From $110', doses: ['500 MG'], productLabel: 'NAD+', imageDose: '500 MG', desc: 'Cellular energy, focus, and wellness optimization.', benefits: ['Energy','Focus','Cellular health'] },
+      { name: 'GHK-CU Glow', accent: 'Aesthetic', price: 'From $95', doses: ['100 MG'], productLabel: 'GHK-CU', imageDose: '100 MG', desc: 'Skin, hair, collagen, and aesthetic wellness.', benefits: ['Skin support','Collagen','Glow'] },
+      { name: 'Wolverine Stack', accent: 'Recovery', price: 'From $115', doses: ['20 MG'], productLabel: 'WOLVERINE', imageDose: '20 MG', desc: 'Simplified recovery stack for healing and mobility.', benefits: ['Enhanced recovery','Mobility','Healing support'] }
+    ];
+    let selectedDose = '5 MG';
+
+    function renderDoseButtons() {
+      document.getElementById('dose-buttons').innerHTML = Object.keys(semaglutide).map(dose => `
+        <button onclick="selectDose('${dose}')" class="rounded-2xl border px-3 py-3 text-center text-sm font-black transition ${selectedDose === dose ? 'border-[#ef8d22] bg-[#fff4e9] text-[#ef8d22]' : 'border-slate-200 bg-white hover:border-[#ef8d22]'}">
+          ${dose === '10 MG' ? '<div class="mb-1 text-[9px]">RECOMMENDED</div>' : ''}
+          ${dose}
+          <div class="mt-1 text-[10px] text-slate-500">${semaglutide[dose].type}</div>
+        </button>
+      `).join('');
+    }
+    function selectDose(dose) {
+      selectedDose = dose;
+      updateTotals();
+      renderDoseButtons();
+    }
+    function updateTotals() {
+      const base = semaglutide[selectedDose].price;
+      const nad = document.getElementById('nad-addon')?.checked ? 110 : 0;
+      const recovery = document.getElementById('recovery-stack')?.checked ? 249 : 0;
+      const total = base + nad + recovery;
+      document.getElementById('hero-vial').innerHTML = vialGraphic(semaglutide[selectedDose].product, semaglutide[selectedDose].dose);
+      document.getElementById('checkout-vial').innerHTML = vialGraphic(semaglutide[selectedDose].product, semaglutide[selectedDose].dose);
+      document.getElementById('hero-price').textContent = `$${base}`;
+      document.getElementById('base-price').textContent = `$${base}`;
+      document.getElementById('checkout-dose').textContent = selectedDose;
+      document.getElementById('order-total').textContent = `$${total}/mo`;
+      document.getElementById('sticky-total').textContent = `$${total}/mo`;
+      document.getElementById('bundle-savings').style.display = recovery ? 'flex' : 'none';
+    }
+    function renderProducts() {
+      document.getElementById('featured-products').innerHTML = products.slice(0,3).map(p => productCard(p, true)).join('');
+      document.getElementById('catalog-products').innerHTML = products.map(p => productCard(p, false)).join('');
+      document.getElementById('add-on-list').innerHTML = [
+        { name:'NAD+ Energy Support', price:'$110', image:'/images/nad-500mg.png' },
+        { name:'BPC-157 Recovery', price:'$95', image:'/images/bpc-157-5mg.png' },
+        { name:'TB-500 Mobility Support', price:'$95', image:'/images/tb500-5mg.png' },
+        { name:'GHK-CU Glow', price:'$95', image:'/images/ghk-cu-100mg.png' }
+      ].map(a => `<div class="flex items-center justify-between rounded-xl bg-white/10 p-4"><div class="flex items-center gap-3"><div class="h-14 w-14 rounded-lg bg-white overflow-hidden">${vialGraphic(a.productLabel, a.imageDose)}</div><span class="font-semibold">${a.name}</span></div><button class="rounded-lg bg-[#ef8d22] px-3 py-1 text-sm font-bold">+ Add ${a.price}</button></div>`).join('');
+    }
+    function productCard(p, featured) {
+      return `<div class="product-card transition rounded-[30px] border border-slate-200 bg-white p-7 shadow-sm">
+        <div class="flex h-64 items-center justify-center rounded-[26px] bg-white p-4">${vialGraphic(p.productLabel, p.imageDose)}</div>
+        <div class="mt-6 inline-flex rounded-full bg-[#fff4e9] px-3 py-1 text-xs font-black uppercase tracking-[0.18em] text-[#d9861f]">${p.accent}</div>
+        <h3 class="mt-4 text-3xl font-black">${p.name}</h3>
+        <p class="mt-3 text-slate-600">${p.desc}</p>
+        <div class="mt-5 flex flex-wrap gap-2">${p.doses.map(d => `<span class="rounded-2xl border bg-white px-3 py-2 text-sm font-bold">${d}</span>`).join('')}</div>
+        <div class="mt-6 text-xl font-black">${p.price}</div>
+        ${!featured ? `<div class="mt-5 grid gap-3 sm:grid-cols-2">${p.benefits.map(b => `<div class="rounded-2xl bg-slate-50 px-4 py-3 text-sm font-bold shadow-sm">${b}</div>`).join('')}</div>` : ''}
+      </div>`;
+    }
+
+    document.getElementById('nad-addon').addEventListener('change', updateTotals);
+    document.getElementById('recovery-stack').addEventListener('change', updateTotals);
+    document.getElementById('payment-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Production handoff note: connect this form to Authorize.net Accept.js and your secure backend endpoint. Do not process payments from static HTML only.');
+    });
+    renderDoseButtons();
+    renderProducts();
+    updateTotals();
+  </script>
+</body>
+</html>
